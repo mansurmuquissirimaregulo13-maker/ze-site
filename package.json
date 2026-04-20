@@ -1,0 +1,10 @@
+{
+  "name": "megalink-clean-clone",
+  "version": "1.0.0",
+  "description": "Clone do site Megalink 100% funcional.",
+  "scripts": {
+    "dev": "npx serve ."
+  },
+  "author": "Antigravity",
+  "license": "ISC"
+}
